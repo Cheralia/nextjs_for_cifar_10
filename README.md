@@ -1,1 +1,0 @@
-# nextjs_for_cifar_10
